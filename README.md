@@ -14,7 +14,7 @@
 
 I'm a **data analyst and machine-learning practitioner**. I build end-to-end data products: from the **database design and SQL** underneath, to the **predictive models**, to the **dashboards and AI assistants** that business users work with every day.
 
-- 🔭 **Focus:** customer analytics (churn, retention, RFM), sales analytics, SQL database engineering
+- 🔭 **Focus:** customer analytics (churn, retention, satisfaction, RFM), explainable and causal ML, sales analytics, SQL database engineering
 - 🧠 **Approach:** start from the business question, measure the money impact, and ship a tool people can use, not just a notebook
 - 🛠️ **Engineering habits:** tested code (pytest and SQL test suites), CI with GitHub Actions, Docker, reproducible data
 - 🌱 **Currently exploring:** LLM-powered analytics (Claude API), agentic AI workflows, and their effect on workplace productivity
@@ -26,6 +26,7 @@ I'm a **data analyst and machine-learning practitioner**. I build end-to-end dat
 
 | Project | What it does | Key results | Stack |
 |---|---|---|---|
+| 📦 **[Customer dissatisfaction: explainable and causal ML](https://github.com/iammdsajedulislam/customer-dissatisfaction-ml)** | Predicts which of 138k e-commerce orders will get an unhappy review, explains why with SHAP, and proves late delivery is the cause with double machine learning. Shipped as an API, with a research manuscript | **ROC-AUC 0.77** on a 2025 hold-out · top-10% risk = **78% truly unhappy** · late delivery **+43 pp** dissatisfaction · leakage audit (0.97 → 0.54) | LightGBM · XGBoost · SHAP · DML · FastAPI · Docker · CI |
 | 🛒 **[RetailPulse: MySQL analytics](https://github.com/iammdsajedulislam/retailpulse-mysql-analytics)** | Production-style e-commerce database with 1,000 customers of synthetic data. Every SQL command (all JOIN types, CTEs, window functions…) is explained with real results. | 14 tables · 5 procedures · 7 triggers · **20/20 tests in CI** · 10 business questions answered | MySQL 8 · Python · Docker · GitHub Actions |
 | 📉 **[Telecom churn: profit-driven retention](https://github.com/iammdsajedulislam/telecom-churn-profit)** | Predicts who will churn **and** who is worth a retention offer, using a per-customer cost rule | **ROC-AUC 0.988** · recall 91% · **~83% lower cost** than doing nothing | scikit-learn · Streamlit · pytest · CI |
 | 📊 **[Telecom customer churn prediction](https://github.com/iammdsajedulislam/telecom-customer-churn-prediction)** | Full ML pipeline: EDA, baselines, cross-validation, tuning, threshold optimisation, deployed app | **ROC-AUC 0.937** · accuracy 87% · churn recall 81% | Python · Random Forest · Streamlit Cloud |
@@ -48,6 +49,9 @@ I'm a **data analyst and machine-learning practitioner**. I build end-to-end dat
 <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas">
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+<img src="https://img.shields.io/badge/LightGBM-02569B?style=flat-square&logoColor=white" alt="LightGBM">
+<img src="https://img.shields.io/badge/XGBoost-337AB7?style=flat-square&logoColor=white" alt="XGBoost">
+<img src="https://img.shields.io/badge/SHAP-FF0D57?style=flat-square&logoColor=white" alt="SHAP">
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter">
 <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel">
 
@@ -69,6 +73,7 @@ I'm a **data analyst and machine-learning practitioner**. I build end-to-end dat
 |---|---|
 | **SQL & database design** | 3NF schema, indexing, stored procedures, triggers, role-based security ([RetailPulse](https://github.com/iammdsajedulislam/retailpulse-mysql-analytics)) |
 | **Predictive modelling** | Calibrated gradient boosting, threshold tuning, cost-based decision rules ([churn-profit](https://github.com/iammdsajedulislam/telecom-churn-profit)) |
+| **Explainable & causal ML** | SHAP explanations, leakage audits, and double machine learning to separate cause from correlation ([customer-dissatisfaction-ml](https://github.com/iammdsajedulislam/customer-dissatisfaction-ml)) |
 | **Business impact** | Models judged by money saved, not only accuracy: ~83% lower retention cost |
 | **Analytics apps** | Streamlit apps, a FastAPI + React dashboard, and an LLM chat over company data |
 | **Quality & reproducibility** | pytest suites, SQL data-quality tests, GitHub Actions CI, Docker, fixed-seed data |
